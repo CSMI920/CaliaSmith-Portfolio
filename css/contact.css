@@ -1,0 +1,70 @@
+
+/*  contact page */   
+
+.grandpa{
+  display: flex;
+  margin: auto;
+  padding: 200px 100px;
+  justify-content: space-between;
+  gap: 50px;}
+.left-side{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;}
+.right-side{
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  text-align: center;
+  align-items: center; 
+  gap: 20px;}
+.form-wrp{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;}
+
+h1{
+  font-family: "ivypresto-display", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 36px;
+  margin-bottom: 0;}
+h2, h3{
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 0;}
+.filloutfrm{
+
+  margin: 36px;}
+
+input {
+  padding: 6px 12px;
+  width: 350px;     
+  box-sizing: border-box;
+  background-color: #eeefea;
+  border-radius: 10px;
+  border: none;
+  outline: none;}
+
+textarea{
+    padding: 6px 12px;
+  width: 350px;     
+  box-sizing: border-box;
+  background-color: #eeefea;
+  border-radius: 10px;
+  border: none;
+  outline: none;}
+
+button{
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  padding: 8px;
+  background: #414a39;
+  color: #eeefea;
+  transition: padding 0.2s ease;}
+
+button:hover{
+  padding: 8px 15px;
+  background-color: #2e3529}
