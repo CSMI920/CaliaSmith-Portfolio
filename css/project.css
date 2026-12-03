@@ -15,30 +15,18 @@ h1{
   font-style: normal;
   margin: auto;
   font-weight: 400;
-  font-size: 40px;
-  margin-top: 50px;}
+  font-size: 40px;}
 h2 {
   font-weight: 600;
   font-size: 20px;}
 p{
   font-size: 20px;}
 
-.caroseul {
-  width: 70%;
-  height: fit-content;
-  overflow: hidden;
-  margin: auto;
-  padding: 10px;
-  background-color: #dddbd4;
-  border-radius: 10px;
-  margin-top: 170px;
-  display: flex;}
-
 img{
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 10px;}  
+  border-radius: 10px;} 
 .grandpa-wrp{
   width: 90%;
   max-width: 1200px;
@@ -82,4 +70,59 @@ img{
   display: none;}
 .tab-content.active {
   display: block;}
+#about p{
+  margin-bottom: 100px;
+  font-size: 16px;;}
+.title-tab{
+  color: #aea48a;
+  font-size: 30px;}
 
+
+/* Carosoul page */   
+.slideshow{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-top: 150px;}
+
+.sld-img {
+    max-width: 50%;
+    transition: opacity 0.25s ease, transform 0.35s ease;}
+.sld-img.slide-out-left {
+    opacity: 0;
+    transform: translateX(-40px);}
+.sld-img.slide-out-right {
+    opacity: 0;
+    transform: translateX(40px);}
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;}
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #aaa;
+    cursor: pointer;
+    transition: background-color 0.3s ease;}
+
+.dot.active {
+    background-color: #dbbc6e;}
+
+.arrow-button{
+  width: 34px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  background-color: #aea48a;
+  color: #efeeea;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;}
+.arrow-button:hover{
+  background-color:#9d937b;}

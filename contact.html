@@ -47,43 +47,55 @@
 
     <div>
       <h1> Let's Work Together!</h1>
-      <p> Contact me on my socials, or just fill ou this contact form! </p>
-      <p>  I look forward to creating something amazing together!  </p>
+      <p> Contact me on my socials, or just fill ou this contact form! I look forward to creating something amazing together!</p>
     </div>
 
     <div>
       <h2> Email </h2>
       <a href="mailto:calia920smith@gmail.com"> calia920smith@gmail.com </a>
+
       <h3>  Social  </h3>
-      <a href=""> Instagram </a>
+      <a target="_blank" href="https://www.instagram.com/c.l3ah/"> Instagram </a>
     </div>
   </div>
 
-  <div class="right-side">
-    <div>
-      <p class="filloutfrm"> Fill out the form below and we'll get back to you as soon as 1-2 buisness days.</p> 
-    </div>
+  <div class="right-side" id="right-side">
+    <form id="contact-form">
 
-    <div class="form-wrp">
-
-      <div class="form-sub">
-        <input id="name" name="name" class="form-input" placeholder="Name" type="text" />
+      <div>
+        <p class="filloutfrm"> Fill out the form below and I'll get back to you as soon as 1-2 buisness days.</p> 
       </div>
 
-      <div class="form-sub">
-        <input id="email" name="email" class="form-input" placeholder="Email" type="email" />
+      <div class="form-wrp">
+
+        <div class="form-sub">
+          <input id="name" name="name" class="form-input" placeholder="Name" type="text" />
+        </div>
+
+        <div class="form-sub">
+          <input id="email" name="email" class="form-input" placeholder="Email" type="email" />
+        </div>
+
+        <div class="form-sub">
+          <textarea class="form-textarea" id="message" name="message" placeholder="Your message"></textarea>
+        </div>
+        
       </div>
 
-      <div class="form-sub">
-        <input id="phone" name="phone" class="form-input" placeholder="Number" type="text" />
-      </div>
+      <button class="form-submit" type="submit">Send Message</button>
+  
+  </form>
 
-      <div class="form-sub">
-        <textarea class="form-textarea" id="message" name="message" placeholder="Your message"></textarea>
-      </div>
-    </div>
+  <div class="thank-you" id="thank-you">
+    <h1>Thank You!</h1>
+    <p>Your message has been received. I'll get back to you within 1-2 business days.</p>
+  </div>
 
-    <button class="form-submit" type="submit">Send Message</button>
+</div>
+
+    
+
+  </main>
   
   </div>
 </div>

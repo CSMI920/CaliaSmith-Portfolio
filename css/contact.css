@@ -4,14 +4,15 @@
 .grandpa{
   display: flex;
   margin: auto;
-  padding: 200px 100px;
+  padding: 140px;
   justify-content: space-between;
-  gap: 50px;}
+  flex-direction: column;
+  align-items: center;}
 .left-side{
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: 50px;}
+  text-align: center;
+  margin: auto;}
 .right-side{
   display: flex;
   flex-direction: column;
@@ -24,20 +25,24 @@
   flex-direction: column;
   gap: 20px;}
 
+
 h1{
   font-family: "ivypresto-display", serif;
   font-weight: 400;
   font-style: normal;
   font-size: 36px;
-  margin-bottom: 0;}
+  margin-bottom: 0;
+  color: #b89b54;}
 h2, h3{
   font-size: 14px;
   text-transform: uppercase;
   margin-bottom: 0;}
 .filloutfrm{
-
   margin: 36px;}
-
+h4 {
+  margin-bottom: 15px;}
+p{    
+  max-width: 43ch;}
 input {
   padding: 6px 12px;
   width: 350px;     
@@ -48,7 +53,7 @@ input {
   outline: none;}
 
 textarea{
-    padding: 6px 12px;
+  padding: 6px 12px;
   width: 350px;     
   box-sizing: border-box;
   background-color: #eeefea;
@@ -61,10 +66,63 @@ button{
   border: none;
   outline: none;
   padding: 8px;
-  background: #414a39;
+  background: #b89b54;
   color: #eeefea;
+  margin: 16px;
   transition: padding 0.2s ease;}
 
 button:hover{
   padding: 8px 15px;
-  background-color: #2e3529}
+  background-color: #aa8f4d;
+  color: #dedfda;}
+
+.thank-you {
+    display: none;
+    text-align: center;
+    background-color: #485142;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 30px auto;}
+
+
+
+/* --- Mobile & Portrait Tablets --- */
+@media (max-width: 768px) {
+  .grandpa {
+    flex-direction: column;
+    padding: 40px 20px;
+    gap: 24px; /* Reduced from 50px */
+  }
+
+  .left-side {
+    align-items: center;
+    text-align: center;
+    gap: 14px; /* Tighter gap between text blocks on the left */
+  }
+
+  .right-side {
+    gap: 12px; /* Tighter gap between text/elements on the right */
+  }
+
+  .form-wrp {
+    gap: 12px; /* Tighter spacing inside the form */
+  }
+
+  .filloutfrm {
+    margin: 16px 0; /* Reduced from 36px */
+    width: 100%;
+  }
+
+  h1, h2, h3, p {
+    margin-top: 0;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  input, textarea {
+    width: 100%;
+    max-width: 350px;
+  }
+}
